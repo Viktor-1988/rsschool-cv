@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+  <defs>
+    <linearGradient id="g1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1c1c"/>
+      <stop offset="100%" stop-color="#454545"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#g1)"/>
+  <circle cx="420" cy="220" r="180" fill="#d0c5b6" opacity="0.8"/>
+  <rect x="180" y="150" width="220" height="420" rx="110" fill="#f2ede4" opacity="0.92"/>
+  <rect x="220" y="190" width="140" height="340" rx="70" fill="#352f2a"/>
+  <path d="M270 260c30-40 70-40 100 0v160c-30 40-70 40-100 0z" fill="#201a17" opacity="0.7"/>
+  <text x="50%" y="90%" text-anchor="middle" fill="#ffffff" font-family="'Montserrat', sans-serif" font-size="42" letter-spacing="4">PORTFOLIO</text>
+</svg>
