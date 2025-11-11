@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body class="page">
+    <div class="page__wrapper">
+      <header class="header">
+        <div class="header__inner">
+          <a class="header__logo" href="#hero">Portfolio</a>
+          <nav class="header__nav">
+            <a class="header__link" href="#hero">Главная</a>
+            <a class="header__link" href="#about">Обо мне</a>
+            <a class="header__link" href="#projects">Проекты</a>
+            <a class="header__link" href="#contacts">Контакты</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main">
+        <section class="hero" id="hero">
+          <div class="hero__inner">
+            <div class="hero__content">
+              <p class="hero__subtitle">Привет! Меня зовут Александра</p>
+              <h1 class="hero__title">Фотограф и визуальный рассказчик</h1>
+              <p class="hero__text">
+                Создаю атмосферу доверия на съемке и помогаю почувствовать себя свободно перед камерой. Работаю в студии и на выездных локациях.
+              </p>
+              <div class="hero__actions">
+                <a class="hero__button" href="#projects">Смотреть портфолио</a>
+                <a class="hero__link" href="#contacts">Записаться на съемку</a>
+              </div>
+            </div>
+            <div class="hero__media">
+              <img class="hero__image" src="assets/hero.svg" alt="Фотограф" />
+            </div>
+          </div>
+        </section>
+
+        <section class="about" id="about">
+          <div class="about__inner">
+            <h2 class="about__title">Обо мне</h2>
+            <p class="about__text">
+              Более восьми лет снимаю истории людей и брендов. Помогаю клиентам раскрыться в кадре и сохранить важные моменты.
+            </p>
+            <div class="about__stats">
+              <div class="about__stat">
+                <span class="about__stat-number">8+</span>
+                <span class="about__stat-label">лет опыта</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number">150</span>
+                <span class="about__stat-label">проектов</span>
+              </div>
+              <div class="about__stat">
+                <span class="about__stat-number">12</span>
+                <span class="about__stat-label">городов</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="projects" id="projects">
+          <div class="projects__inner">
+            <h2 class="projects__title">Проекты</h2>
+            <div class="projects__grid">
+              <article class="projects__card">
+                <img class="projects__image" src="assets/portfolio-1.svg" alt="Проект 1" />
+                <h3 class="projects__card-title">Семейная съемка</h3>
+              </article>
+              <article class="projects__card">
+                <img class="projects__image" src="assets/portfolio-2.svg" alt="Проект 2" />
+                <h3 class="projects__card-title">Портрет</h3>
+              </article>
+              <article class="projects__card">
+                <img class="projects__image" src="assets/portfolio-3.svg" alt="Проект 3" />
+                <h3 class="projects__card-title">Свадебная съемка</h3>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="contacts" id="contacts">
+          <div class="contacts__inner">
+            <h2 class="contacts__title">Контакты</h2>
+            <p class="contacts__text">
+              Напишите мне на почту <a href="mailto:hello@photo.com">hello@photo.com</a> или позвоните по телефону <a href="tel:+487356990">+48 735 699 0</a>.
+            </p>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div class="footer__inner">
+          <p class="footer__copy">© 2024 Александра. Все права защищены.</p>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
